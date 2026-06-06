@@ -10,38 +10,38 @@
   <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
-  <div id="app" class="shell">
-    <aside class="sidebar">
-      <header class="brand">
-        <div class="brand-icon" aria-hidden="true">
-          <svg viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="currentColor" opacity=".08"/><path d="M12 26V14h5a4 4 0 0 1 0 8h-1v4H12zm3-7h2a1.5 1.5 0 0 0 0-3h-2v3z" fill="currentColor"/><path d="M22 26V14h8v3h-5v2h4v3h-4v4h-3z" fill="currentColor" opacity=".6"/></svg>
+<body class="layout-topnav">
+  <div id="app" class="shell shell-topnav">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="masthead-brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="currentColor" opacity=".12"/><path d="M12 26V14h5a4 4 0 0 1 0 8h-1v4H12zm3-7h2a1.5 1.5 0 0 0 0-3h-2v3z" fill="currentColor"/><path d="M22 26V14h8v3h-5v2h4v3h-4v4h-3z" fill="currentColor" opacity=".6"/></svg>
+          </div>
+          <div>
+            <span class="brand-org">نواة للتحصيل الإلكتروني</span>
+            <span class="brand-sys">منصة الفواتير والمدفوعات</span>
+          </div>
         </div>
-        <div>
-          <span class="brand-org">نواة للتحصيل الإلكتروني</span>
-          <span class="brand-sys">منصة الفواتير والمدفوعات</span>
-        </div>
-      </header>
-      <nav id="nav" class="nav"></nav>
-      <div class="bank-indicator">
-        <span class="indicator-dot"></span>
-        <div><strong>البوابة البنكية</strong><small><span class="num">3</span> بنوك متصلة</small></div>
-      </div>
-    </aside>
-    <div class="workspace">
-      <header class="topbar">
-        <div>
-          <nav class="breadcrumb" id="breadcrumb"></nav>
-          <h1 id="page-title" class="page-title"></h1>
-          <p id="page-sub" class="page-sub"></p>
-        </div>
-        <div class="topbar-end">
+        <div class="masthead-actions">
+          <div class="bank-indicator">
+            <span class="indicator-dot"></span>
+            <span><strong>البوابة البنكية</strong> · <span class="num">3</span> بنوك</span>
+          </div>
           <button class="btn btn-primary" id="new-inv">+ إصدار فاتورة</button>
           <div class="profile">
             <div class="profile-avatar">و.ح</div>
             <div><strong>وليد الحبيب</strong><span>مسؤول التحصيل</span></div>
           </div>
         </div>
+      </div>
+      <nav id="nav" class="masthead-nav" aria-label="القائمة الرئيسية"></nav>
+    </header>
+    <div class="page-area">
+      <header class="page-head">
+        <nav class="breadcrumb" id="breadcrumb"></nav>
+        <h1 id="page-title" class="page-title"></h1>
+        <p id="page-sub" class="page-sub"></p>
       </header>
       <main id="view" class="content"></main>
       <footer class="app-footer">

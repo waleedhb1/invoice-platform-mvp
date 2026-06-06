@@ -69,14 +69,16 @@ function payModal(inv) {
 }
 
 function renderNav() {
-  const sections = [
-    { label: "عام", items: [["dashboard", "لوحة التحصيل"]] },
-    { label: "الفواتير", items: [["invoices", "سجل الفواتير"], ["beneficiaries", "المستفيدون"], ["approvals", "الموافقات"]] },
-    { label: "المدفوعات", items: [["payments", "سجل المدفوعات"], ["banks", "التكامل البنكي"]] },
+  const items = [
+    ["dashboard", "لوحة التحصيل"],
+    ["invoices", "سجل الفواتير"],
+    ["beneficiaries", "المستفيدون"],
+    ["approvals", "الموافقات"],
+    ["payments", "المدفوعات"],
+    ["banks", "التكامل البنكي"],
   ];
-  $("#nav").innerHTML = sections.map((s) =>
-    `<div class="nav-section">${s.label}</div>` +
-    s.items.map(([id, l]) => `<button class="nav-item${route === id ? " active" : ""}" data-r="${id}">${l}</button>`).join("")
+  $("#nav").innerHTML = items.map(([id, l]) =>
+    `<button class="nav-item${route === id ? " active" : ""}" data-r="${id}">${l}</button>`
   ).join("");
   $("#nav").querySelectorAll("[data-r]").forEach((b) => { b.onclick = () => { route = b.dataset.r; render(); }; });
 }
